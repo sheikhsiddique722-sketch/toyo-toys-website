@@ -1,0 +1,29 @@
+:root {
+    --primary-color: #ffa39b;
+    --secondary-color: #a49fff;
+    --dark-color: #3275b8;
+}
+
+/* Header Backgrounds */
+.terms-header { background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); }
+.privacy-header { background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); }
+.refund-header { background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); }
+.tos-header { background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); }
+
+/* Card Styling */
+.card {
+    background-color: rgb(240, 232, 232);
+    border: none;
+    padding: 2rem;
+}
+
+.card h3{
+    color: #e64a4a;
+}
+
+/* Footer */
+.footer-area { background-color: var(--dark-color); }
+
+/* Typography & Headings */
+h3 { color: var(--primary-color); }
+p { color: #333; line-height: 1.6; }

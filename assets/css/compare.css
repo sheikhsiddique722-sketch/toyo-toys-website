@@ -1,0 +1,61 @@
+/* HEADER */
+.compare-header{
+    background:linear-gradient(135deg,#bad4fc,#ff7abc);
+    color:white;
+}
+
+.compare-header h1{
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.compare-button{
+    background-color: #eb6bab;
+    color: #e7f1fc;
+    box-shadow: 0 10px 15px #df378b;
+    letter-spacing: 1px;
+    border-radius: 8px;
+    height: 40px;
+    width: 120px;
+}
+
+.compare-button:hover {
+    background-color: #eb489a;
+    transform: scale(1.02);
+}
+
+/* CONTAINER */
+.compare-box{
+    background:rgb(255, 254, 254);
+    border-radius:15px;
+    box-shadow:0 20px 35px rgba(26, 25, 25, 0.08);
+}
+
+/* PRODUCT IMAGE */
+.product-img{
+    height:150px;
+    object-fit:contain;
+}
+
+/* TABLE */
+table th{
+    background:#6f8499;
+    color:white;
+}
+
+.feature-row:hover{
+    background:#f1f3f5;
+    transition:0.3s;
+}
+
+.best-price{
+    background:#d8e9dc !important;
+    font-weight:bold;
+}
+
+/* BADGE */
+.badge-best{
+    position:absolute;
+    top:-10px;
+    right:-10px;
+}

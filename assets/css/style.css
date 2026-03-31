@@ -1,0 +1,355 @@
+
+*{
+  margin: 0;
+}
+
+body {
+    background-color: #FFF8F0;
+}
+
+.toyo-header{
+    background: linear-gradient(#0574a0, #67cfff);
+}
+
+.toyo-header h6{
+    color: rgb(56, 55, 55);
+    font-size: medium;
+}
+
+/*   search bar  */
+
+.form-control{
+  width: 100%;
+  background: linear-gradient(#d9e5eb, #e4c5d9);
+  box-shadow: 0 5px 10px rgb(243, 140, 212);
+}
+
+.form-control:hover{
+  background: linear-gradient(rgb(238, 200, 206), rgb(187, 218, 231));
+  box-shadow: 0 5px 10px rgb(62, 150, 209);
+}
+
+.btn{
+  background-color: #fdde51;
+}
+
+
+/*   logo navbar start  */
+
+.lago-navbar {
+    background: linear-gradient(rgb(247, 219, 224), white, rgb(248, 207, 214));
+}
+
+.lago-navbar .navbar-text{
+  color: #8a3030;
+  transition: all 0.3s ease;
+}
+
+.lago-navbar .nav-item{
+  color: #7a1717;
+  transition: all 0.3s ease;
+}
+
+.lago-navbar .nav-icon{
+  transition: all 0.3s ease;
+}
+
+/* hover effect */
+
+.lago-navbar a:hover .navbar-text{
+  color: #0c7097;
+  transform: translateY(-2px);
+}
+
+.lago-navbar .nav-item:hover .nav-icon{
+  transform: scale(1.15);
+}
+
+
+.navbar-expand-lg .nav-link{
+  transition: all 0.3s ease;
+}
+
+.navbar-expand-lg .nav-link:hover{
+  color: #f0efef;
+  font-weight: 500;
+  transform: translateY(-3px) scale(1.05);
+}
+
+
+/*   navbar  start   */
+
+.navbar-expand-lg {
+    background-color: #1da7d1;
+    
+}
+
+
+/*     by age & price  */
+.dropdown-submenu {
+  position: relative;
+}
+
+.dropdown-submenu > .dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-left: 0.1rem;
+  display: none;
+}
+
+.dropdown-submenu:hover > .dropdown-menu {
+  display: block;
+}
+
+/* dropdown item hover */
+.dropdown-menu .dropdown-item:hover {
+  background-color: #ffd6e0;
+  color: #07588f;
+}
+
+/*    hero-section start    */
+
+.mt-4 {
+  color: #d34c34;
+}
+
+.mt-5 {
+  transition: all 0.35s ease;
+}
+
+.image-col {
+  border-radius: 100px;
+  transition: all 0.35s ease;
+}
+
+.image-col:hover {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 12px 30px rgb(145, 215, 236);
+}
+
+.mt-5 h6{
+  color: #bb1e87;
+  font-size: large;
+}
+
+/* text hover */
+.mt-5:hover h6 {
+  color: #eba904;
+  transform:  scale(1.05);
+}
+
+/*     categories start    */ 
+     /* by price */
+
+.pt-5 h2{
+  color: #d34c34;
+  font-weight: 700;
+}
+
+.card-img {
+  border-radius: 10%;
+  transition: all 0.3s ease;
+}
+.card{
+  background-color: #ffffff;
+    border-radius: 12px;
+}
+
+
+.card-img:hover {
+   transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 10px 15px rgb(177, 199, 206);
+}
+
+.mt-5 h5{
+  color: rgb(10, 103, 131);
+}
+
+.mt-5:hover h5{
+  color: #d8308c;
+  transform: scale(1.05);
+}
+
+/*  featured   start   */
+
+.mt-5{
+  transition: all 0.3s ease;
+}
+
+.mt-5:hover{
+  transform: translateY(-2px);
+}
+
+.mt-5 p{
+  color: #646464;
+  transition: all 0.3s ease;
+}
+
+.mt-5:hover p{
+  color: #0180a0;
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+.card-img-top{
+  transition: all 0.3s ease;
+}
+
+.card-img-top:hover{
+  transform: translateY(-1px);
+  transform: scale(1.05);
+}
+
+.mt-3 .btn{
+  background-color: #f863a1;
+  border: 5px 5px 5px black;
+  height: 40px;
+  transition: all 0.3s ease;
+}
+
+.mt-3:hover .btn{
+  background: linear-gradient(#6eb4c5, #f863a1);
+  transform: scale(1.03);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Subscribe Section */
+.subscribe-section {
+    background: linear-gradient(rgb(247, 189, 213));
+}
+
+.btn{
+  background-color: #fdde51;
+}
+
+.subscribe-section h4{
+  color: #bb1515;
+}
+
+.subscribe-section p{
+  color: #36024b;
+}
+
+.features-section{
+  background: rgb(183, 239, 247);
+  box-shadow: 0 5px 10px rgb(62, 150, 209);
+}
+
+.feature-box h6{
+  color: #1a7ca3;
+  transition: all 0.3s ease;
+}
+
+.feature-box:hover h6{
+  color: #94125e;
+  transform: scale(1.05);
+}
+
+.feature-box{
+  background: linear-gradient(rgb(206, 205, 205));
+  box-shadow: 0 5px 8px rgb(105, 105, 105);
+  height: 200px;
+  width: 250px;
+}
+
+.feature-box:hover {
+    background: linear-gradient(rgb(231, 193, 199), rgb(179, 179, 248), rgb(248, 206, 212));
+    box-shadow: 0 5px 8px rgb(154, 154, 250);
+    transform: translateY(-5px) scale(1.03);
+    transition:all 0.3s ease;
+}
+
+/* Main Footer Background */
+.main-footer {
+    background: linear-gradient(rgb(255, 182, 212));
+}
+
+.main-footer h5,h6{
+  color: #0f91ce;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: large;
+}
+
+.main-footer:hover h5{
+  color: rgb(45, 54, 184);
+  transform: scale(1.03);
+}
+
+.main-footer:hover h6{
+  color: rgb(25, 73, 177);
+  transform: scale(1.03);
+}
+
+/* Footer Links */
+.footer-link {
+    text-decoration: none;
+    color: #05104e;
+    transition:all 0.3s ease;
+}
+
+.footer-link:hover {
+    color: #df2222;
+}
+
+/* Bottom Bar */
+.bottom-bar {
+    background: linear-gradient(rgb(118, 118, 196),rgb(231, 165, 176),rgb(114, 114, 206));
+}
+
+/*     scroll bar    */
+
+.scroll-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 20px;
+  background: #ec1c95;
+  transition: 0.3s ease;
+}
+
+.scroll-top:hover {
+  background: #d4529e;
+  transform: scale(1.05);
+}
+
+
+
+
+#whatsapp{
+        height: 50px;
+        width: auto;
+        position: fixed;
+        right: 20px;
+        bottom: 20px;
+}

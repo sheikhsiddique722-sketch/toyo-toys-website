@@ -1,0 +1,72 @@
+/* Hero Section */
+.about-hero{
+    background:linear-gradient(135deg,#ebd5d5,#6897b6);
+    color:#fff;
+    padding:120px 0;
+}
+
+.about-hero h1{
+    font-size:48px;
+    font-weight:700;
+}
+
+.about-hero p{
+    font-size:20px;
+    opacity:0.8;
+    color: #2a59bd;
+}
+
+/* Section Title */
+.section-title{
+    font-weight:700;
+    font-size:36px;
+}
+
+/* Cards */
+.luxury-card{
+    background:#fff;
+    border:none;
+    border-radius:15px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.luxury-card:hover{
+    transform:translateY(-8px);
+}
+
+/* Values Section */
+.value-icon{
+    font-size:40px;
+    color:#b89647;
+}
+
+/* CTA */
+.cta-section{
+    background:#dad4d4;
+    color:#b15353;
+    padding:80px 0;
+    border-radius:20px;
+    box-shadow: 2px 5px 10px rgb(143, 140, 140);
+}
+
+.cta-btn{
+    background:#f58dc6;
+    border:none;
+    padding:12px 30px;
+    border-radius:30px;
+    font-weight:600;
+    color:#fff;
+    transition:0.3s;
+}
+
+.cta-btn:hover{
+    background:#f066c2;
+}
+
+
+
+
+
+
+
