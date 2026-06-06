@@ -19,7 +19,7 @@ The project features a colorful user interface, engaging animations, and an inte
 
 ## Live Demo
 
-[Toyo Toys Website Live Demo](https://sheikhsiddique722-sketch.github.io/toyo-toys-website/?utm_source=chatgpt.com)
+https://sheikhsiddique722-sketch.github.io/toyo-toys-website/
 
 ## Developer
 
